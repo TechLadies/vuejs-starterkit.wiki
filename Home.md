@@ -3,6 +3,9 @@
 Our step-by-step learning objectives is here
 
 - Pre-requisites
+  - NodeJS 12 or better
+  - VS Code or a similar text editor
+  - Some VueJS knowledge would be good
 
 - Basics
   - what we are using and why
@@ -47,13 +50,6 @@ Our step-by-step learning objectives is here
     - vuex
     - vue-router
 
----
-
-## Pre-requisites
-
-- NodeJS 12 or better
-- VS Code or a similar text editor
-- Some VueJS knowledge would be good
 
 ### Notes
 
