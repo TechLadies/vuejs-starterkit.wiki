@@ -15,6 +15,12 @@ Our step-by-step learning objectives is here
   - Buefy or Bulma
 
 - Beginning
+  - Things To Build
+    - Setup data
+    - Products Page
+    - Product Component
+    - Carts Page
+    - Cart Component
   - Coverage
     - components
     - props
@@ -22,12 +28,7 @@ Our step-by-step learning objectives is here
     - data
     - methods
     - computed
-  - Things To Build
-    - Setup data
-    - Products Page
-    - Product Component
-    - Carts Page
-    - Cart Component
+  - completion branch: beginning-done
 
 - Intermediate
   - Things to Build
@@ -39,6 +40,7 @@ Our step-by-step learning objectives is here
     - vue-router
     - life cycle
     - Fetch API
+  - completion branch: intermediate-done
 
 - Advanced (And Technical Task)
   - Things to Build
@@ -49,6 +51,7 @@ Our step-by-step learning objectives is here
   - Coverage
     - vuex
     - vue-router
+  - completion branch: advance-done
 
 
 ### Notes
