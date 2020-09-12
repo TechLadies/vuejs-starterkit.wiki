@@ -53,6 +53,11 @@ Our step-by-step learning objectives is here
     - vue-router
   - completion branch: advance-done
 
+- Buefy
+  - add buefy to application
+  - https://buefy.org/documentation/start/#npm-or-yarn
+  - work on improving login page and navbar
+
 
 ### Notes
 
